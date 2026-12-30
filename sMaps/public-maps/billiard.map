@@ -1,0 +1,40 @@
+[
+   [
+      {
+         "rotX":"0",
+         "breakable":"false",
+         "posY":"-1375",
+         "id":"BILLIARD ROOM",
+         "interior":"1",
+         "type":"object",
+         "collisions":"true",
+         "rotY":"0",
+         "doublesided":"false",
+         "scale":"1",
+         "posX":"816",
+         "model":"14777",
+         "alpha":"255",
+         "posZ":"1000",
+         "rotZ":"0",
+         "dimension":"1"
+      },
+      {
+         "rotX":"0",
+         "breakable":"false",
+         "posY":"-1375",
+         "id":"BILLIARD ROOM",
+         "interior":"1",
+         "type":"object",
+         "collisions":"true",
+         "rotY":"0",
+         "doublesided":"false",
+         "scale":"1",
+         "posX":"816",
+         "model":"14777",
+         "alpha":"255",
+         "posZ":"1000",
+         "rotZ":"0",
+         "dimension":"2"
+      }
+   ]
+]

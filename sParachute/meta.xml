@@ -1,0 +1,18 @@
+<meta>
+    <script src="utility.luac" type="client" cache="false" />
+    <script src="parachute.lua" cache="false" />
+    <script src="parachute_cl.luac" type="client" cache="false" />
+    <script src="skydiving_cl.luac" type="client" cache="false" />
+    <script src="openChute.luac" type="client" cache="false" />
+    <script src="client_anim.luac" type="client" cache="false" />
+    
+    <file src="parachuteopen.mp3" />
+    
+    <export function="removeParachute" type="client" />
+    <export function="stopSkyDiving" type="client" />
+    <export function="isPlayerSkyDiving" type="client" />
+    <export function="isPlayerParachuting" type="client" />
+    
+    <min_mta_version server="1.5.5-9.13846" client="1.5.5-9.13846" />
+    <download_priority_group>-116</download_priority_group>
+</meta>

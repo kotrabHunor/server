@@ -1,0 +1,424 @@
+<meta>
+    <script src="sourceG.luac" type="shared" cache="false" />
+    <script src="sourceS.lua" type="server" />
+    <script src="sourceC.luac" type="client" cache="false" />
+    
+    <script src="dataG.luac" type="shared" cache="false" />
+    <script src="textureCacheC.luac" type="client" cache="false" />
+    
+    <export function="getVehicleHeadlight" type="client" />
+    <export function="getWheelPaintJobCount" type="client" />
+    <export function="getHeadlightPaintJobCount" type="client" />
+    <export function="removeVehicleCurrentPjTexture" type="client" />
+    <export function="maybeApplyVehicleStoredPj" type="client" />
+    <export function="removeVehicleCurrentHeadlightTexture" type="client" />
+    <export function="maybeApplyVehicleStoredHeadlight" type="client" />
+    <export function="removeVehicleCurrentWheelTexture" type="client" />
+    <export function="maybeApplyVehicleStoredWheel" type="client" />
+    <export function="getVehiclePJ" type="client" />
+    <export function="getVehicleWheel" type="client" />
+    
+    <export function="isTextureValid" type="shared" />
+    <export function="getCustomPrice" type="shared" />
+    
+    <file src="textures/car_trailer/1.dds" />
+    <file src="textures/car_trailer/2.dds" />
+    <file src="textures/car_trailer/3.dds" />
+    
+    <file src="textures/emergency_seel/audi_q7/army.dds" />
+    <file src="textures/emergency_seel/audi_q7/army2.dds" />
+    <file src="textures/emergency_seel/audi_q7/nav.dds" />
+    <file src="textures/emergency_seel/audi_q7/okf.dds" />
+    <file src="textures/emergency_seel/audi_q7/pd.dds" />
+    
+    <file src="textures/emergency_seel/audi_rs6/nav.dds" />
+    <file src="textures/emergency_seel/audi_rs6/okf.dds" />
+    <file src="textures/emergency_seel/audi_rs6/omsz1.dds" />
+    <file src="textures/emergency_seel/audi_rs6/omsz2.dds" />
+    <file src="textures/emergency_seel/audi_rs6/pd.dds" />
+    
+    <file src="textures/emergency_seel/audi_tt/army1.dds" />
+    <file src="textures/emergency_seel/audi_tt/army2.dds" />
+    <file src="textures/emergency_seel/audi_tt/nav.dds" />
+    <file src="textures/emergency_seel/audi_tt/okf.dds" />
+    <file src="textures/emergency_seel/audi_tt/pd1.dds" />
+    <file src="textures/emergency_seel/audi_tt/pd2.dds" />
+    
+    <file src="textures/emergency_seel/bmw_f11/army1.dds" />
+    <file src="textures/emergency_seel/bmw_f11/army2.dds" />
+    <file src="textures/emergency_seel/bmw_f11/nav.dds" />
+    <file src="textures/emergency_seel/bmw_f11/omsz.dds" />
+    <file src="textures/emergency_seel/bmw_f11/pd.dds" />
+    
+    <file src="textures/emergency_seel/firetruck/1.dds" />
+    
+    <file src="textures/emergency_seel/police_maverick/heli1.dds" />
+    <file src="textures/emergency_seel/police_maverick/heli2.dds" />
+    <file src="textures/emergency_seel/police_maverick/heli3.dds" />
+    <file src="textures/emergency_seel/police_maverick/heli4.dds" />
+    <file src="textures/emergency_seel/police_maverick/heli5.dds" />
+    <file src="textures/emergency_seel/police_maverick/heli6.dds" />
+    <file src="textures/emergency_seel/police_maverick/heli7.dds" />
+    
+    <file src="textures/emergency_seel/skoda_octavia/army.dds" />
+    <file src="textures/emergency_seel/skoda_octavia/army2.dds" />
+    <file src="textures/emergency_seel/skoda_octavia/nav.dds" />
+    <file src="textures/emergency_seel/skoda_octavia/okf.dds" />
+    <file src="textures/emergency_seel/skoda_octavia/omsz.dds" />
+    <file src="textures/emergency_seel/skoda_octavia/pd.dds" />
+    
+    <file src="textures/emergency_seel/sprinter/army.dds" />
+    <file src="textures/emergency_seel/sprinter/nav.dds" />
+    <file src="textures/emergency_seel/sprinter/okf.dds" />
+    <file src="textures/emergency_seel/sprinter/omsz.dds" />
+    <file src="textures/emergency_seel/sprinter/pd.dds" />
+    
+    <file src="textures/emergency_seel/bearcat/1.dds" />
+    
+    <file src="textures/futo/1.dds" />
+    <file src="textures/futo/2.dds" />
+    <file src="textures/futo/3.dds" />
+    <file src="textures/futo/4.dds" />
+    
+    <file src="textures/headlight_seel/audi_a8/1.dds" />
+    <file src="textures/headlight_seel/audi_a8/2.dds" />
+    <file src="textures/headlight_seel/audi_a8/3.dds" />
+    
+    <file src="textures/headlight_seel/bmw_3_series_g20/1.dds" />
+    
+    <file src="textures/headlight_seel/bmw_3_series_e46/1.dds" />
+    <file src="textures/headlight_seel/bmw_3_series_e46/2.dds" />
+    <file src="textures/headlight_seel/bmw_3_series_e46/3.dds" />
+    <file src="textures/headlight_seel/bmw_3_series_e46/4.dds" />
+    
+    <file src="textures/headlight_seel/bmw_5_series_e34/1.dds" />
+    <file src="textures/headlight_seel/bmw_5_series_e34/2.dds" />
+    <file src="textures/headlight_seel/bmw_5_series_e34/3.dds" />
+    <file src="textures/headlight_seel/bmw_5_series_e34/4.dds" />
+    <file src="textures/headlight_seel/bmw_5_series_e34/5.dds" />
+    <file src="textures/headlight_seel/bmw_5_series_e34/6.dds" />
+    
+    <file src="textures/headlight_seel/bmw_5_series_e60/1.dds" />
+    <file src="textures/headlight_seel/bmw_5_series_e60/2.dds" />
+    <file src="textures/headlight_seel/bmw_5_series_e60/3.dds" />
+    <file src="textures/headlight_seel/bmw_5_series_e60/4.dds" />
+    <file src="textures/headlight_seel/bmw_5_series_e60/5.dds" />
+    <file src="textures/headlight_seel/bmw_5_series_e60/6.dds" />
+    
+    <file src="textures/headlight_seel/bmw_7_series_e38/1.dds" />
+    <file src="textures/headlight_seel/bmw_7_series_e38/2.dds" />
+    <file src="textures/headlight_seel/bmw_7_series_e38/3.dds" />
+    <file src="textures/headlight_seel/bmw_7_series_e38/4.dds" />
+    <file src="textures/headlight_seel/bmw_7_series_e38/5.dds" />
+    <file src="textures/headlight_seel/bmw_7_series_e38/6.dds" />
+    <file src="textures/headlight_seel/bmw_7_series_e38/7.dds" />
+    <file src="textures/headlight_seel/bmw_7_series_e38/8.dds" />
+    <file src="textures/headlight_seel/bmw_7_series_e38/9.dds" />
+    <file src="textures/headlight_seel/bmw_7_series_e38/10.dds" />
+    <file src="textures/headlight_seel/bmw_7_series_e38/11.dds" />
+    
+    <file src="textures/headlight_seel/bmw_m635/1.dds" />
+    <file src="textures/headlight_seel/bmw_m635/2.dds" />
+    <file src="textures/headlight_seel/bmw_m635/3.dds" />
+    <file src="textures/headlight_seel/chevrolet_caprice_87/1.dds" />
+    <file src="textures/headlight_seel/chevrolet_caprice_87/2.dds" />
+    <file src="textures/headlight_seel/chevrolet_caprice_87/3.dds" />
+    <file src="textures/headlight_seel/chevrolet_caprice_87/4.dds" />
+    <file src="textures/headlight_seel/chevrolet_caprice_87/5.dds" />
+    <file src="textures/headlight_seel/chevrolet_caprice_87/6.dds" />
+    <file src="textures/headlight_seel/chevrolet_caprice_87/7.dds" />
+    <file src="textures/headlight_seel/chevrolet_caprice_87/8.dds" />
+    <file src="textures/headlight_seel/chevrolet_caprice_87/9.dds" />
+    <file src="textures/headlight_seel/ford_mustang_gt/1.dds" />
+    <file src="textures/headlight_seel/ford_mustang_gt/2.dds" />
+    <file src="textures/headlight_seel/honda_civic/1.dds" />
+    <file src="textures/headlight_seel/honda_civic/2.dds" />
+    <file src="textures/headlight_seel/honda_civic/3.dds" />
+    <file src="textures/headlight_seel/honda_civic/4.dds" />
+    <file src="textures/headlight_seel/honda_civic/5.dds" />
+    <file src="textures/headlight_seel/honda_civic/6.dds" />
+    <file src="textures/headlight_seel/honda_civic/7.dds" />
+    <file src="textures/headlight_seel/mercedes-benz_amg_gt/1.dds" />
+    <file src="textures/headlight_seel/mercedes-benz_w220/1.dds" />
+    <file src="textures/headlight_seel/mercedes-benz_w220/2.dds" />
+    <file src="textures/headlight_seel/mercedes-benz_w220/3.dds" />
+    <file src="textures/headlight_seel/mercedes-benz_w220/4.dds" />
+    <file src="textures/headlight_seel/mercedes-benz_w220/5.dds" />
+    <file src="textures/headlight_seel/nissan_240sx/1.dds" />
+    <file src="textures/headlight_seel/nissan_240sx/2.dds" />
+    <file src="textures/headlight_seel/nissan_240sx/3.dds" />
+    <file src="textures/headlight_seel/nissan_240sx/4.dds" />
+    <file src="textures/headlight_seel/nissan_skyline_r34_gtr/1.dds" />
+    <file src="textures/headlight_seel/nissan_skyline_r34_gtr/2.dds" />
+    <file src="textures/headlight_seel/nissan_skyline_r34_gtr/3.dds" />
+    <file src="textures/headlight_seel/nissan_skyline_r34_gtr/4.dds" />
+    <file src="textures/headlight_seel/nissan_skyline_r34_gtr/5.dds" />
+    <file src="textures/headlight_seel/nissan_skyline_r34_gtr/6.dds" />
+    <file src="textures/headlight_seel/nissan_skyline_r34_gtr/7.dds" />
+    <file src="textures/headlight_seel/nissan_skyline_r34_gtr/8.dds" />
+    <file src="textures/headlight_seel/toyota_supra_a90/1.dds" />
+    <file src="textures/headlight_seel/volkswagen_scirocco/1.dds" />
+    <file src="textures/headlight_seel/volkswagen_scirocco/2.dds" />
+    <file src="textures/headlight_seel/volkswagen_scirocco/3.dds" />
+    <file src="textures/headlight_seel/volkswagen_scirocco/4.dds" />
+    <file src="textures/headlight_seel/volkswagen_scirocco/5.dds" />
+    <file src="textures/headlight_seel/volkswagen_scirocco/6.dds" />
+    <file src="textures/headlight_seel/w206/1.dds" />
+    <file src="textures/headlight_seel/w206/2.dds" />
+    <file src="textures/headlight_seel/vw_golf_vii/1.dds" />
+    <file src="textures/headlight_seel/ram1500/1.dds" />
+    <file src="textures/headlight_seel/audi_80/1.dds" />
+    <file src="textures/headlight_seel/audi_80/2.dds" />
+    <file src="textures/headlight_seel/audi_a6/1.dds" />
+    <file src="textures/headlight_seel/bmw_x5/1.dds" />
+    <file src="textures/headlight_seel/bmw_x5/2.dds" />
+    <file src="textures/headlight_seel/bmw_x5/3.dds" />
+    <file src="textures/headlight_seel/bmw_x5/4.dds" />
+    <file src="textures/headlight_seel/bmw_x5/5.dds" />
+    <file src="textures/headlight_seel/seat_leon/1.dds" />
+    <file src="textures/headlight_seel/skoda_octavia/1.dds" />
+    <file src="textures/headlight_seel/skoda_octavia/2.dds" />
+    <file src="textures/headlight_seel/skoda_octavia/3.dds" />
+    <file src="textures/headlight_seel/skoda_octavia/4.dds" />
+    <file src="textures/headlight_seel/volkswagen_bora/1.dds" />
+    <file src="textures/headlight_seel/volkswagen_golf_v/1.dds" />
+    <file src="textures/headlight_seel/volkswagen_golf_v/2.dds" />
+    <file src="textures/headlight_seel/volkswagen_golf_v/3.dds" />
+    
+    <file src="textures/oktato_seel/e420.dds" />
+    <file src="textures/oktato_seel/golfv.dds" />
+    <file src="textures/oktato_seel/passat.dds" />
+    
+    <file src="textures/packer_seel/empty.dds" />
+    <file src="textures/packer_seel/pf.dds" />
+    <file src="textures/packer_seel/apms.dds" />
+    <file src="textures/packer_seel/bms.dds" />
+    <file src="textures/packer_seel/fix.dds" />
+    
+    
+    <file src="textures/taxi_seel/190evo.dds" />
+    <file src="textures/taxi_seel/a8d4.dds" />
+    <file src="textures/taxi_seel/bora.dds" />
+    <file src="textures/taxi_seel/caprice.dds" />
+    <file src="textures/taxi_seel/caravelle.dds" />
+    <file src="textures/taxi_seel/e34.dds" />
+    <file src="textures/taxi_seel/e38.dds" />
+    <file src="textures/taxi_seel/e60.dds" />
+    <file src="textures/taxi_seel/evo1.dds" />
+    <file src="textures/taxi_seel/evo2.dds" />
+    <file src="textures/taxi_seel/f11.dds" />
+    <file src="textures/taxi_seel/focus.dds" />
+    <file src="textures/taxi_seel/giulia.dds" />
+    <file src="textures/taxi_seel/golfv.dds" />
+    <file src="textures/taxi_seel/golfvii.dds" />
+    <file src="textures/taxi_seel/impreza.dds" />
+    <file src="textures/taxi_seel/lada.dds" />
+    <file src="textures/taxi_seel/leon.dds" />
+    <file src="textures/taxi_seel/m4.dds" />
+    <file src="textures/taxi_seel/m81.dds" />
+    <file src="textures/taxi_seel/m82.dds" />
+    <file src="textures/taxi_seel/octaviamk1.dds" />
+    <file src="textures/taxi_seel/passat.dds" />
+    <file src="textures/taxi_seel/range.dds" />
+    <file src="textures/taxi_seel/rs4b8.dds" />
+    <file src="textures/taxi_seel/rs6c7.dds" />
+    <file src="textures/taxi_seel/sprinter.dds" />
+    <file src="textures/taxi_seel/w212.dds" />
+    <file src="textures/taxi_seel/w220.dds" />
+    <file src="textures/taxi_seel/x5.dds" />
+    
+    
+    <file src="textures/urmatrans/1.dds" />
+    <file src="textures/urmatrans/2.dds" />
+    <file src="textures/urmatrans/3.dds" />
+    <file src="textures/urmatrans/4.dds" />
+    <file src="textures/urmatrans/5.dds" />
+    <file src="textures/urmatrans/6.dds" />
+    <file src="textures/urmatrans/7.dds" />
+    <file src="textures/urmatrans/8.dds" />
+    <file src="textures/urmatrans/9.dds" />
+    <file src="textures/urmatrans/10.dds" />
+    <file src="textures/urmatrans/11.dds" />
+    <file src="textures/urmatrans/12.dds" />
+    <file src="textures/urmatrans/13.dds" />
+    <file src="textures/urmatrans/14.dds" />
+    <file src="textures/urmatrans/15.dds" />
+    <file src="textures/urmatrans/16.dds" />
+    <file src="textures/urmatrans/17.dds" />
+    <file src="textures/urmatrans/18.dds" />
+    
+    
+    <file src="textures/wheels_seel/audi_a8/1.dds" />
+    <file src="textures/wheels_seel/bmw_e60/1.dds" />
+    <file src="textures/wheels_seel/bmw_m4/1.dds" />
+    <file src="textures/wheels_seel/bmw_m4/2.dds" />
+    <file src="textures/wheels_seel/bmw_m4/3.dds" />
+    <file src="textures/wheels_seel/bmw_m4/4.dds" />
+    <file src="textures/wheels_seel/bmw_m4/5.dds" />
+    <file src="textures/wheels_seel/caprice/1.dds" />
+    <file src="textures/wheels_seel/caprice/2.dds" />
+    <file src="textures/wheels_seel/caprice/3.dds" />
+    <file src="textures/wheels_seel/drag/1.dds" />
+    <file src="textures/wheels_seel/drag/2.dds" />
+    <file src="textures/wheels_seel/drag/3.dds" />
+    <file src="textures/wheels_seel/hubcaps/1.dds" />
+    <file src="textures/wheels_seel/hubcaps/2.dds" />
+    <file src="textures/wheels_seel/hubcaps/3.dds" />
+    <file src="textures/wheels_seel/hubcaps/4.dds" />
+    <file src="textures/wheels_seel/hubcaps/5.dds" />
+    <file src="textures/wheels_seel/hubcaps/6.dds" />
+    <file src="textures/wheels_seel/hubcaps/7.dds" />
+    <file src="textures/wheels_seel/hubcaps/8.dds" />
+    <file src="textures/wheels_seel/hubcaps/9.dds" />
+    <file src="textures/wheels_seel/hubcaps/10.dds" />
+    <file src="textures/wheels_seel/hubcaps/11.dds" />
+    <file src="textures/wheels_seel/hubcaps/12.dds" />
+    <file src="textures/wheels_seel/hubcaps/13.dds" />
+    <file src="textures/wheels_seel/hubcaps/14.dds" />
+    <file src="textures/wheels_seel/hubcaps/15.dds" />
+    <file src="textures/wheels_seel/hubcaps/16.dds" />
+    <file src="textures/wheels_seel/hubcaps/17.dds" />
+    <file src="textures/wheels_seel/hubcaps/18.dds" />
+    <file src="textures/wheels_seel/hubcaps/19.dds" />
+    <file src="textures/wheels_seel/hubcaps/20.dds" />
+    <file src="textures/wheels_seel/hubcaps/21.dds" />
+    <file src="textures/wheels_seel/hubcaps/22.dds" />
+    <file src="textures/wheels_seel/hubcaps/23.dds" />
+    <file src="textures/wheels_seel/hubcaps/24.dds" />
+    <file src="textures/wheels_seel/hubcaps/25.dds" />
+    <file src="textures/wheels_seel/hubcaps/26.dds" />
+    <file src="textures/wheels_seel/hubcaps/27.dds" />
+    <file src="textures/wheels_seel/hubcaps/28.dds" />
+    <file src="textures/wheels_seel/hubcaps/29.dds" />
+    <file src="textures/wheels_seel/hubcaps/30.dds" />
+    <file src="textures/wheels_seel/hubcaps/31.dds" />
+    <file src="textures/wheels_seel/hubcaps/32.dds" />
+    <file src="textures/wheels_seel/hubcaps/33.dds" />
+    <file src="textures/wheels_seel/hubcaps/34.dds" />
+    <file src="textures/wheels_seel/hubcaps/35.dds" />
+    <file src="textures/wheels_seel/hubcaps/36.dds" />
+    <file src="textures/wheels_seel/hubcaps/37.dds" />
+    <file src="textures/wheels_seel/hubcaps/38.dds" />
+    <file src="textures/wheels_seel/hubcaps/39.dds" />
+    <file src="textures/wheels_seel/hubcaps/40.dds" />
+    <file src="textures/wheels_seel/hubcaps/41.dds" />
+    <file src="textures/wheels_seel/hubcaps/42.dds" />
+    <file src="textures/wheels_seel/hubcaps/43.dds" />
+    <file src="textures/wheels_seel/hubcaps/44.dds" />
+    <file src="textures/wheels_seel/hubcaps/45.dds" />
+    <file src="textures/wheels_seel/hubcaps/46.dds" />
+    <file src="textures/wheels_seel/hubcaps/47.dds" />
+    <file src="textures/wheels_seel/hubcaps/48.dds" />
+    <file src="textures/wheels_seel/hubcaps/49.dds" />
+    <file src="textures/wheels_seel/hubcaps/50.dds" />
+    <file src="textures/wheels_seel/hubcaps/51.dds" />
+    <file src="textures/wheels_seel/hubcaps/52.dds" />
+    <file src="textures/wheels_seel/hubcaps/53.dds" />
+    <file src="textures/wheels_seel/hubcaps/54.dds" />
+    <file src="textures/wheels_seel/hubcaps/55.dds" />
+    <file src="textures/wheels_seel/hubcaps/56.dds" />
+    <file src="textures/wheels_seel/hubcaps/57.dds" />
+    <file src="textures/wheels_seel/hubcaps/58.dds" />
+    <file src="textures/wheels_seel/hubcaps/59.dds" />
+    <file src="textures/wheels_seel/hubcaps/60.dds" />
+    <file src="textures/wheels_seel/hubcaps/61.dds" />
+    <file src="textures/wheels_seel/hubcaps/62.dds" />
+    <file src="textures/wheels_seel/hubcaps/63.dds" />
+    <file src="textures/wheels_seel/hubcaps/64.dds" />
+    <file src="textures/wheels_seel/hubcaps/65.dds" />
+    <file src="textures/wheels_seel/hubcaps/66.dds" />
+    <file src="textures/wheels_seel/hubcaps/67.dds" />
+    <file src="textures/wheels_seel/hubcaps/68.dds" />
+    <file src="textures/wheels_seel/hubcaps/69.dds" />
+    <file src="textures/wheels_seel/hubcaps/70.dds" />
+    <file src="textures/wheels_seel/hubcaps/71.dds" />
+    <file src="textures/wheels_seel/hubcaps/72.dds" />
+    <file src="textures/wheels_seel/hubcaps/73.dds" />
+    <file src="textures/wheels_seel/hubcaps/74.dds" />
+    <file src="textures/wheels_seel/hubcaps/75.dds" />
+    <file src="textures/wheels_seel/hubcaps/76.dds" />
+    <file src="textures/wheels_seel/hubcaps/77.dds" />
+    <file src="textures/wheels_seel/hubcaps/78.dds" />
+    <file src="textures/wheels_seel/hubcaps/79.dds" />
+    <file src="textures/wheels_seel/hubcaps/80.dds" />
+    <file src="textures/wheels_seel/hubcaps/81.dds" />
+    <file src="textures/wheels_seel/hubcaps/82.dds" />
+    <file src="textures/wheels_seel/hubcaps/83.dds" />
+    <file src="textures/wheels_seel/hubcaps/84.dds" />
+    <file src="textures/wheels_seel/hubcaps/85.dds" />
+    <file src="textures/wheels_seel/hubcaps/86.dds" />
+    <file src="textures/wheels_seel/hubcaps/87.dds" />
+    <file src="textures/wheels_seel/hubcaps/88.dds" />
+    <file src="textures/wheels_seel/hubcaps/89.dds" />
+    <file src="textures/wheels_seel/hubcaps/90.dds" />
+    <file src="textures/wheels_seel/hubcaps/91.dds" />
+    <file src="textures/wheels_seel/hubcaps/92.dds" />
+    <file src="textures/wheels_seel/hubcaps/93.dds" />
+    <file src="textures/wheels_seel/hubcaps/94.dds" />
+    <file src="textures/wheels_seel/hubcaps/95.dds" />
+    <file src="textures/wheels_seel/hubcaps/96.dds" />
+    <file src="textures/wheels_seel/hubcaps/97.dds" />
+    <file src="textures/wheels_seel/hubcaps/98.dds" />
+    <file src="textures/wheels_seel/hubcaps/99.dds" />
+    <file src="textures/wheels_seel/hubcaps/100.dds" />
+    <file src="textures/wheels_seel/hubcaps/101.dds" />
+    <file src="textures/wheels_seel/hubcaps/102.dds" />
+    <file src="textures/wheels_seel/hubcaps/103.dds" />
+    <file src="textures/wheels_seel/hubcaps/104.dds" />
+    <file src="textures/wheels_seel/hubcaps/105.dds" />
+    <file src="textures/wheels_seel/hubcaps/106.dds" />
+    <file src="textures/wheels_seel/hubcaps/107.dds" />
+    <file src="textures/wheels_seel/hubcaps/108.dds" />
+    <file src="textures/wheels_seel/hubcaps/109.dds" />
+    <file src="textures/wheels_seel/hubcaps/110.dds" />
+    <file src="textures/wheels_seel/hubcaps/111.dds" />
+    <file src="textures/wheels_seel/hubcaps/112.dds" />
+    <file src="textures/wheels_seel/hubcaps/113.dds" />
+    <file src="textures/wheels_seel/hubcaps/114.dds" />
+    <file src="textures/wheels_seel/hubcaps/115.dds" />
+    <file src="textures/wheels_seel/hubcaps/116.dds" />
+    <file src="textures/wheels_seel/hubcaps/117.dds" />
+    <file src="textures/wheels_seel/hubcaps/118.dds" />
+    <file src="textures/wheels_seel/hubcaps/119.dds" />
+    <file src="textures/wheels_seel/hubcaps/120.dds" />
+    <file src="textures/wheels_seel/hubcaps/121.dds" />
+    <file src="textures/wheels_seel/hubcaps/122.dds" />
+    <file src="textures/wheels_seel/hubcaps/123.dds" />
+    <file src="textures/wheels_seel/hubcaps/124.dds" />
+    <file src="textures/wheels_seel/hubcaps/125.dds" />
+    <file src="textures/wheels_seel/hubcaps/126.dds" />
+    <file src="textures/wheels_seel/hubcaps/127.dds" />
+    <file src="textures/wheels_seel/hubcaps/128.dds" />
+    <file src="textures/wheels_seel/hubcaps/129.dds" />
+    <file src="textures/wheels_seel/hubcaps/130.dds" />
+    <file src="textures/wheels_seel/hubcaps/131.dds" />
+    <file src="textures/wheels_seel/hubcaps/132.dds" />
+    <file src="textures/wheels_seel/hubcaps/133.dds" />
+    <file src="textures/wheels_seel/hubcaps/134.dds" />
+    <file src="textures/wheels_seel/hubcaps/135.dds" />
+    <file src="textures/wheels_seel/hubcaps/136.dds" />
+    <file src="textures/wheels_seel/hubcaps/137.dds" />
+    <file src="textures/wheels_seel/hubcaps/138.dds" />
+    <file src="textures/wheels_seel/impala/1.dds" />
+    <file src="textures/wheels_seel/mb_w212/1.dds" />
+    <file src="textures/wheels_seel/ronalt/1.dds" />
+    <file src="textures/wheels_seel/ronalt/2.dds" />
+    <file src="textures/wheels_seel/ronalt/3.dds" />
+    <file src="textures/wheels_seel/ronalt/4.dds" />
+    <file src="textures/wheels_seel/ronalt/5.dds" />
+    <file src="textures/wheels_seel/ronalt/6.dds" />
+    <file src="textures/wheels_seel/ronalt/7.dds" />
+    <file src="textures/wheels_seel/ronalt/8.dds" />
+    <file src="textures/wheels_seel/ronalt/9.dds" />
+    <file src="textures/wheels_seel/ronalt/10.dds" />
+    <file src="textures/wheels_seel/subaru_wrx/1.dds" />
+    <file src="textures/wheels_seel/w206/1.dds" />
+    <file src="textures/wheels_seel/vette/1.dds" />
+    <file src="textures/wheels_seel/audi_80/1.dds" />
+    <file src="textures/wheels_seel/audi_rs6/1.dds" />
+    <file src="textures/wheels_seel/mb_300_sel/1.dds" />
+    <file src="textures/wheels_seel/vw_bora/1.dds" />
+    
+    <download_priority_group>-114</download_priority_group>
+    <min_mta_version client="1.6.0-9.21765" server="1.6.0-9.21765" />
+</meta>

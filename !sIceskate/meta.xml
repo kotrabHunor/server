@@ -1,0 +1,23 @@
+<meta>
+    <include resource="sControls" />
+    
+    <script src="sourceG.lua" type="shared" cache="false" />
+    <script src="sourceS.lua" type="server" />
+    <script src="sourceC.lua" type="client" cache="false" />
+    
+    <file src="files/blade.wav" />
+    <file src="files/bladel1.wav" />
+    <file src="files/bladel2.wav" />
+    <file src="files/bladel3.wav" />
+    <file src="files/blader1.wav" />
+    <file src="files/blader2.wav" />
+    <file src="files/blader3.wav" />
+    
+    <file src="files/headlight.dds" />
+    <file src="files/light.dds" />
+    <file src="files/snow_particle.dds" />
+    <file src="files/tri.dds" />
+    
+    <download_priority_group>-22</download_priority_group>
+    <min_mta_version client="1.6.0-9.21765" server="1.6.0-9.21765" />
+</meta>

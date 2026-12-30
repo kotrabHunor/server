@@ -1,0 +1,88 @@
+[
+	[
+		{
+			"rotX": "0",
+			"type": "removeWorldObject",
+			"posY": "110.92969",
+			"interior": "10",
+			"rotZ": "0",
+			"lodModel": "0",
+			"radius": "3.3909135",
+			"model": "2165",
+			"posZ": "1007.8125",
+			"rotY": "0",
+			"posX": "272.83594",
+			"id": "removeWorldObject (MED_OFFICE_DESK_1) (1)"
+		},
+		{
+			"rotX": "0",
+			"type": "removeWorldObject",
+			"posY": "108.42188",
+			"interior": "10",
+			"rotZ": "0",
+			"lodModel": "0",
+			"radius": "2.7432575",
+			"model": "1806",
+			"posZ": "1007.8047",
+			"rotY": "0",
+			"posX": "271.35156",
+			"id": "removeWorldObject (MED_OFFICE_CHAIR) (1)"
+		},
+		{
+			"rotX": "0",
+			"type": "removeWorldObject",
+			"posY": "108.34375",
+			"interior": "10",
+			"rotZ": "0",
+			"lodModel": "0",
+			"radius": "2.7432575",
+			"model": "1806",
+			"posZ": "1007.8047",
+			"rotY": "0",
+			"posX": "275.15625",
+			"id": "removeWorldObject (MED_OFFICE_CHAIR) (2)"
+		},
+		{
+			"rotX": "0",
+			"type": "removeWorldObject",
+			"posY": "107.625",
+			"interior": "10",
+			"rotZ": "0",
+			"lodModel": "0",
+			"radius": "2.7154844",
+			"model": "2356",
+			"posZ": "1007.7969",
+			"rotY": "0",
+			"posX": "272.53906",
+			"id": "removeWorldObject (police_OFF_CHAIR) (1)"
+		},
+		{
+			"rotX": "0",
+			"type": "removeWorldObject",
+			"posY": "108.64063",
+			"interior": "10",
+			"rotZ": "0",
+			"lodModel": "0",
+			"radius": "3.3909135",
+			"model": "2165",
+			"posZ": "1007.8125",
+			"rotY": "0",
+			"posX": "276.75781",
+			"id": "removeWorldObject (MED_OFFICE_DESK_1) (2)"
+		},
+		{
+			"rotX": "0",
+			"type": "removeWorldObject",
+			"posY": "110.60938",
+			"interior": "10",
+			"rotZ": "0",
+			"lodModel": "0",
+			"radius": "2.7432575",
+			"model": "1806",
+			"posZ": "1007.8047",
+			"rotY": "0",
+			"posX": "276.92188",
+			"id": "removeWorldObject (MED_OFFICE_CHAIR) (3)"
+		}
+	]
+]

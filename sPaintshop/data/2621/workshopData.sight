@@ -1,0 +1,214 @@
+[
+	{
+		"workshopPoint": 0,
+		"lastMail": 25,
+		"upgrades": [
+			0,
+			0,
+			0,
+			0,
+			0,
+			0
+		],
+		"paintshopWorks": [],
+		"maintanceData": [
+			true,
+			true,
+			true,
+			true,
+			true,
+			true,
+			true,
+			true,
+			true,
+			true,
+			true,
+			true,
+			true,
+			true,
+			true,
+			true,
+			true
+		],
+		"mixerTank": {
+			"color": [
+				200,
+				200,
+				200,
+				200,
+				200,
+				200,
+				200,
+				200,
+				200,
+				200,
+				200,
+				200,
+				200,
+				200
+			],
+			"primer": 20.5,
+			"base": [
+				23.5,
+				23.5
+			]
+		},
+		"workshopPermissions": [
+			{
+				"1": true,
+				"2": true,
+				"3": true,
+				"4": true,
+				"5": true,
+				"6": true,
+				"7": true,
+				"8": true,
+				"9": true,
+				"10": true,
+				"11": true,
+				"12": true,
+				"13": true,
+				"14": true,
+				"15": true,
+				"16": true,
+				"name": "Sara Williams"
+			}
+		],
+		"mails": [
+			{
+				"emailTime": 1754139639,
+				"referrer": 5,
+				"price": 245000,
+				"emailType": "offer",
+				"partNames": [
+					"Hátsó lökhárító",
+					"Bal hátsó ajtó",
+					"Jobb első ajtó",
+					"Motorháztető",
+					"Csomagtartó",
+					"Bal első ajtó"
+				],
+				"paintMetal": true,
+				"textId": 9,
+				"pictureName": "458_3_242132.png",
+				"offerTimeout": 70,
+				"serverDatas": {
+					"partNames": [
+						"Hátsó lökhárító",
+						"Bal hátsó ajtó",
+						"Jobb első ajtó",
+						"Motorháztető",
+						"Csomagtartó",
+						"Bal első ajtó"
+					],
+					"paint": "#242132",
+					"plate": 717779,
+					"paintMetal": true,
+					"price": 140000,
+					"maskName": "458_3_242132_MASK.png",
+					"pictureName": "458_3_242132.png",
+					"model": 458
+				},
+				"paint": "#242132",
+				"plate": 717779,
+				"titleId": 2,
+				"customerType": 9,
+				"maskName": "458_3_242132_MASK.png",
+				"from": [
+					34,
+					49
+				],
+				"model": 458
+			}
+		],
+		"gunStates": [
+			{
+				"tank": false,
+				"paintLevel": 0,
+				"player": false,
+				"paintType": false,
+				"mixer": false
+			},
+			{
+				"tank": false,
+				"paintLevel": 0,
+				"player": false,
+				"paintType": false,
+				"mixer": false
+			}
+		],
+		"stockData": [
+			[
+				0,
+				false
+			],
+			[
+				0,
+				false
+			],
+			[
+				0,
+				false
+			],
+			[
+				0,
+				false
+			],
+			[
+				0,
+				false
+			],
+			[
+				0,
+				false
+			],
+			[
+				0,
+				false
+			],
+			[
+				0,
+				false
+			],
+			[
+				0,
+				false
+			],
+			[
+				0,
+				false
+			],
+			[
+				0,
+				false
+			],
+			[
+				0,
+				false
+			],
+			[
+				0,
+				false
+			],
+			[
+				0,
+				false
+			],
+			[
+				0,
+				false
+			],
+			[
+				0,
+				false
+			],
+			[
+				0,
+				false
+			]
+		]
+	}
+]]]]		]
+		]
+	}
+]]

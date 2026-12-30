@@ -1,0 +1,6 @@
+<meta>
+    <script src="anticheat_compiler/sourceS_seel.lua" type="server" />
+    <script src="anticheat_developer/sourceS.lua" type="server" />
+    <min_mta_version client="1.6.0-9.21765" server="1.6.0-9.21765" />
+    <download_priority_group>-54</download_priority_group>
+</meta>

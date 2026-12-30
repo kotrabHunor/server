@@ -1,0 +1,199 @@
+[
+	[
+		{
+			"stockData": [
+				[
+					0,
+					false
+				],
+				[
+					0,
+					false
+				],
+				[
+					0,
+					false
+				],
+				[
+					0,
+					false
+				],
+				[
+					0,
+					false
+				],
+				[
+					0,
+					false
+				],
+				[
+					0,
+					false
+				],
+				[
+					0,
+					false
+				],
+				[
+					0,
+					false
+				],
+				[
+					0,
+					false
+				],
+				[
+					0,
+					false
+				],
+				[
+					0,
+					false
+				],
+				[
+					0,
+					false
+				],
+				[
+					0,
+					false
+				],
+				[
+					0,
+					false
+				],
+				[
+					0,
+					false
+				],
+				[
+					0,
+					false
+				]
+			],
+			"workshopPermissions": [],
+			"upgrades": [
+				0,
+				0,
+				0,
+				0,
+				0,
+				0
+			],
+			"paintshopWorks": [],
+			"maintanceData": [
+				false,
+				false,
+				false,
+				false,
+				false,
+				false,
+				false,
+				false,
+				false,
+				false,
+				false,
+				false,
+				false,
+				false,
+				false,
+				false,
+				false
+			],
+			"mixerTank": {
+				"color": [
+					0,
+					0,
+					0,
+					0,
+					0,
+					0,
+					0,
+					0,
+					0,
+					0,
+					0,
+					0,
+					0,
+					0
+				],
+				"primer": 0,
+				"base": [
+					0,
+					0
+				]
+			},
+			"lastMail": 711,
+			"mails": [
+				{
+					"emailTime": 1755011272,
+					"referrer": 6,
+					"customerType": 10,
+					"unread": false,
+					"emailType": "offer",
+					"partNames": [
+						"Hátsó lökhárító",
+						"Bal első ajtó",
+						"Motorháztető",
+						"Jobb első ajtó",
+						"Csomagtartó"
+					],
+					"paintMetal": true,
+					"textId": 10,
+					"playerReplyPrice": 1,
+					"pictureName": "429_3_57B458.png",
+					"plate": 829679,
+					"playerReply": [
+						1,
+						1
+					],
+					"price": 155000,
+					"offerTimeout": 265,
+					"customerReplyWait": 139,
+					"model": 429,
+					"titleId": 2,
+					"from": [
+						53,
+						17
+					],
+					"playerReplyTime": 1755264092,
+					"maskName": "429_3_57B458_MASK.png",
+					"serverDatas": {
+						"partNames": [
+							"Hátsó lökhárító",
+							"Bal első ajtó",
+							"Motorháztető",
+							"Jobb első ajtó",
+							"Csomagtartó"
+						],
+						"paint": "#57B458",
+						"maskName": "429_3_57B458_MASK.png",
+						"model": 429,
+						"price": 155000,
+						"plate": 829679,
+						"pictureName": "429_3_57B458.png",
+						"paintMetal": true
+					},
+					"paint": "#57B458"
+				}
+			],
+			"gunStates": [
+				{
+					"tank": false,
+					"paintLevel": 0,
+					"player": false,
+					"paintType": false,
+					"mixer": false
+				},
+				{
+					"tank": false,
+					"paintLevel": 0,
+					"player": false,
+					"paintType": false,
+					"mixer": false
+				}
+			],
+			"workshopPoint": 0
+		}
+	]
+]

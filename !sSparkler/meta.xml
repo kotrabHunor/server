@@ -1,0 +1,11 @@
+<meta>
+    <script src="sourceC.lua" type="client" cache="false" />
+    
+    <file src="files/particle.dds" />
+    <file src="files/sparkler.mp3" />
+    
+    <export function="useSparkler" type="client" />
+    
+    <download_priority_group>-24</download_priority_group>
+    <min_mta_version client="1.6.0-9.21765" server="1.6.0-9.21765" />
+</meta>

@@ -1,0 +1,7 @@
+<meta>
+    <min_mta_version client="1.6.0" server="1.6.0" />
+    <script src="sourceS.lua" type="server" />
+    <script src="sourceC_seel.luac" type="client" cache="false" />
+    <file src="files/count.mp3" />
+    <download_priority_group>-140</download_priority_group>
+</meta>

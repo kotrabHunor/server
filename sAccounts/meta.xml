@@ -1,0 +1,33 @@
+<meta>
+    <script src="sourceS.lua" type="server" />
+    <script src="sourceC_seel.lua" type="client" cache="false" />
+    
+    <script src="islandC_seel.lua" type="client" cache="false" />
+    <script src="charCreationC_seel.lua" type="client" cache="false" />
+    
+    <export function="getIsCharacterSelected" type="client" />
+    
+    
+    <file src="files/airp.mp3" />
+    <file src="files/airport.mp3" />
+    <file src="files/login1.mp3" />
+    <file src="files/login2.mp3" />
+    <file src="files/login3.mp3" />
+    <file src="files/login4.mp3" />
+    <file src="files/login5.mp3" />
+    <file src="files/login6.mp3" />
+    <file src="files/login7.mp3" />
+    <file src="files/logohexa.mp3" />
+    <file src="files/logoimpact1.mp3" />
+    <file src="files/logoimpact2.mp3" />
+    <file src="files/logoimpact3.mp3" />
+    <file src="files/intro.mp3" />
+    
+    <file src="files/light.dds" />
+    <file src="files/pass.dds" />
+    <file src="files/star.dds" />
+    <file src="files/vignette.dds" />
+    
+    <download_priority_group>-162</download_priority_group>
+    <min_mta_version client="1.6.0-9.21765" server="1.6.0-9.21765" />
+</meta>

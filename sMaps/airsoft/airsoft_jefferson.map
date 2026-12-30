@@ -1,0 +1,22 @@
+[
+	[
+		{
+			"rotX": "0",
+			"breakable": "true",
+			"posY": "-1191.6",
+			"id": "object (roofstuff12) (1)",
+			"interior": "15",
+			"type": "object",
+			"alpha": "255",
+			"rotY": "0",
+			"doublesided": "true",
+			"scale": "0.69999999",
+			"posX": "2245.8999",
+			"model": "1693",
+			"collisions": "false",
+			"posZ": "1037.5",
+			"rotZ": "90",
+			"dimension": "0"
+		}
+	]
+]
